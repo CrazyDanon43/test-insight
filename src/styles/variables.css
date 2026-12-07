@@ -20,6 +20,7 @@
   --fs-xs: 0.75rem;
   --fs-sm: 0.875rem;
   --fs-md: 1rem;
+  --fs-nav: 1.125rem;
   --fs-lg: 1.25rem;
   --fs-xl: 1.5rem;
   --fs-2xl: 2.5rem;
@@ -39,12 +40,14 @@
 
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
+  --radius-control: 0.625rem;
   --radius-xl: 4rem;
   --radius-round: 50%;
 
   --shadow-sm: 0 2px 4px rgb(22 43 69 / 0.25);
   --shadow-md: 0 4px 8px rgb(22 43 69 / 0.22);
 
-  --container-max: 1600px;
+  --container-max: 1464px;
   --container-padding: var(--space-6);
+  --header-height: 5rem;
 }
