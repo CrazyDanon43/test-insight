@@ -1,0 +1,50 @@
+:root {
+  --color-bg: #eaf4ff;
+  --color-surface: #ffffff;
+  --color-primary: #2264ab;
+  --color-primary-hover: #1a5290;
+  --color-accent: #fdb706;
+  --color-accent-hover: #e5a400;
+  --color-text: #162b45;
+  --color-text-muted: #6f86a6;
+  --color-on-primary: #ffffff;
+  --color-on-accent: #162b45;
+
+  --font-family: 'Inter Variable', Arial, Helvetica, sans-serif;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2.5rem;
+  --fs-hero: clamp(2.25rem, 3.6vw, 3.25rem);
+
+  --lh-tight: 1.2;
+  --lh-base: 1.5;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-xl: 4rem;
+  --radius-round: 50%;
+
+  --shadow-sm: 0 2px 4px rgb(22 43 69 / 0.25);
+  --shadow-md: 0 4px 8px rgb(22 43 69 / 0.22);
+
+  --container-max: 1600px;
+  --container-padding: var(--space-6);
+}
