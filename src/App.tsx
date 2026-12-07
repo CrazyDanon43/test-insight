@@ -6,6 +6,7 @@ import {
   isSectionId,
   type SectionId,
 } from './data/navigation'
+import Overview from './pages/Overview/Overview'
 import './App.css'
 
 function getSectionFromHash(): SectionId {
@@ -47,7 +48,11 @@ function App() {
         <p className="visually-hidden" aria-live="polite">
           Открыт раздел «{activeItem.label}»
         </p>
-        <SectionPlaceholder key={activeItem.id} section={activeItem} />
+        {activeItem.id === 'overview' ? (
+          <Overview />
+        ) : (
+          <SectionPlaceholder key={activeItem.id} section={activeItem} />
+        )}
       </main>
     </div>
   )

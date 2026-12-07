@@ -1,0 +1,33 @@
+.swatch-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12.375rem;
+  height: 8.25rem;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.swatch-card__dot {
+  width: 4.25rem;
+  height: 4.25rem;
+  border-radius: var(--radius-round);
+  box-shadow: 0 2px 4px rgb(22 43 69 / 20%);
+}
+
+.swatch-card__dot--accent {
+  background: var(--color-accent);
+}
+
+.swatch-card__dot--primary {
+  background: var(--color-primary);
+}
+
+@media (max-width: 600px) {
+  .swatch-card {
+    width: calc(50% - 0.75rem);
+    min-width: 8rem;
+    height: 7rem;
+  }
+}
