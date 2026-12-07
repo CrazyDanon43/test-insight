@@ -6,7 +6,7 @@ type SwatchCardProps = {
 
 function SwatchCard({ color }: SwatchCardProps) {
   return (
-    <div className="swatch-card">
+    <div className="swatch-card" aria-hidden="true">
       <span
         className={`swatch-card__dot swatch-card__dot--${color}`}
         aria-hidden="true"

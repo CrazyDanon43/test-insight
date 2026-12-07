@@ -81,6 +81,11 @@
   background: var(--color-accent-hover);
 }
 
+.overview__cta:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 3px;
+}
+
 .overview__cta:active {
   transform: translateY(1px);
   box-shadow:
@@ -120,7 +125,9 @@
   .overview__actions {
     margin-top: 2rem;
   }
+}
 
+@media (max-width: 900px) {
   .overview__steps {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
